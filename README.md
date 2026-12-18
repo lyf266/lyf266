@@ -140,6 +140,23 @@
 
 ---
 
+### 🎓 专业认证 (Credentials)
+
+<div align="center">
+
+[![Google AI Professional Certificate](https://img.shields.io/badge/Google-AI%20Professional%20Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://coursera.org/verify/professional-cert/JXMIRE6NW726)
+[![Coursera Verified](https://img.shields.io/badge/Coursera-8--Course%20Specialization-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://coursera.org/verify/professional-cert/JXMIRE6NW726)
+
+<br/>
+
+**[Google AI Professional Certificate](https://coursera.org/verify/professional-cert/JXMIRE6NW726)** · Issued by Google via Coursera · Dec 16, 2026
+
+<sub>AI Fundamentals · AI for Brainstorming and Planning · AI for Research and Insights · AI for Writing and Communicating · AI for Content Creation · AI for Data Analysis · AI for App Building · AI for App Deployment</sub>
+
+</div>
+
+---
+
 ### 🌐 联系我
 
 <div align="center">
