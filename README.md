@@ -144,6 +144,17 @@
 
 <div align="center">
 
+[![SAP Certified - Joule Studio Developer](https://img.shields.io/badge/SAP%20Certified-Joule%20Studio%20Developer-0070F2?style=for-the-badge&logo=sap&logoColor=white)](https://www.credly.com/badges/b532c8b2-f927-4272-b879-9223d7886890)
+[![Credly Verified](https://img.shields.io/badge/Credly-Verified%20Badge-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/badges/b532c8b2-f927-4272-b879-9223d7886890)
+
+<br/>
+
+**[SAP Certified - Joule Studio Developer](https://www.credly.com/badges/b532c8b2-f927-4272-b879-9223d7886890)** · SAP (verified via Credly) · Issued Dec 19, 2026 · Valid through Dec 20, 2027
+
+<sub>Enterprise AI Agent &amp; Skill Development · Core Technical Skills &amp; Architectural Understanding for SAP Joule Studio</sub>
+
+<br/><br/>
+
 [![Google AI Professional Certificate](https://img.shields.io/badge/Google-AI%20Professional%20Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://coursera.org/verify/professional-cert/JXMIRE6NW726)
 [![Coursera Verified](https://img.shields.io/badge/Coursera-8--Course%20Specialization-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://coursera.org/verify/professional-cert/JXMIRE6NW726)
 
