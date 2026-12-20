@@ -142,21 +142,38 @@
 
 ### 🎓 专业认证 (Credentials)
 
-<div align="center">
-  <a href="https://www.credly.com/badges/b532c8b2-f927-4272-b879-9223d7886890">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cert-sap-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cert-sap-light.svg" />
-      <img alt="SAP Certified — Joule Studio Developer" src="./assets/cert-sap-dark.svg" width="49%" />
-    </picture>
-  </a>&nbsp;<a href="https://coursera.org/verify/professional-cert/JXMIRE6NW726">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cert-google-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cert-google-light.svg" />
-      <img alt="Google AI Professional Certificate" src="./assets/cert-google-dark.svg" width="49%" />
-    </picture>
-  </a>
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.credly.com/badges/b532c8b2-f927-4272-b879-9223d7886890">
+        <img src="./assets/badge-sap-joule.png" width="84" align="right" alt="SAP Certified - Joule Studio Developer" />
+      </a>
+      <h3><a href="https://www.credly.com/badges/b532c8b2-f927-4272-b879-9223d7886890">SAP Certified — Joule Studio Developer</a></h3>
+      <p><b>SAP · Credly Verified</b></p>
+      <ul>
+        <li>Enterprise AI Agent &amp; Skill Development for SAP Joule Studio</li>
+        <li>Issued <code>Dec 19, 2026</code> · Valid through <code>Dec 20, 2027</code></li>
+      </ul>
+      <p>
+        <a href="https://www.credly.com/badges/b532c8b2-f927-4272-b879-9223d7886890"><img src="https://img.shields.io/badge/Credly-Verified_%E2%86%97-0070F2?style=flat-square&logo=credly&logoColor=white" alt="Credly Verified" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://coursera.org/verify/professional-cert/JXMIRE6NW726">
+        <img src="./assets/badge-google-ai.png" width="84" align="right" alt="Google AI Professional Certificate" />
+      </a>
+      <h3><a href="https://coursera.org/verify/professional-cert/JXMIRE6NW726">Google AI Professional Certificate</a></h3>
+      <p><b>Google · Coursera 8-Course Specialization</b></p>
+      <ul>
+        <li>Applied AI across Research, Data Analysis, App Building &amp; Deployment</li>
+        <li>Issued <code>Dec 16, 2026</code> · 8 Courses Completed</li>
+      </ul>
+      <p>
+        <a href="https://coursera.org/verify/professional-cert/JXMIRE6NW726"><img src="https://img.shields.io/badge/Coursera-Verified_%E2%86%97-0056D2?style=flat-square&logo=coursera&logoColor=white" alt="Coursera Verified" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
