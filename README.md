@@ -144,6 +144,22 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=89C9BA457DCFE9AB5FA0183D37490CF8C72B0DDD6ACAC49B354B4111B3BCBC6A">
+        <img src="./assets/badge-oracle-agentic-ai.png" width="96" align="right" alt="Oracle Agentic AI Certified Foundations Associate" />
+      </a>
+      <h3><a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=89C9BA457DCFE9AB5FA0183D37490CF8C72B0DDD6ACAC49B354B4111B3BCBC6A">Agentic AI Certified Foundations Associate</a></h3>
+      <p><b>Oracle · Oracle University Verified</b></p>
+      <ul>
+        <li>Core AI Agent Concepts, LangChain, OpenAI Agents SDK, MCP Server, OCI Enterprise AI Agents &amp; Oracle AI Database</li>
+        <li>Issued <code>Dec 23, 2026</code> · Valid through <code>Dec 23, 2028</code></li>
+      </ul>
+      <p>
+        <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=89C9BA457DCFE9AB5FA0183D37490CF8C72B0DDD6ACAC49B354B4111B3BCBC6A"><img src="https://img.shields.io/badge/Oracle-Verified_%E2%86%97-00688B?style=flat-square&logo=oracle&logoColor=white" alt="Oracle Verified" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://www.credly.com/badges/b532c8b2-f927-4272-b879-9223d7886890">
         <img src="./assets/badge-sap-joule.png" width="84" align="right" alt="SAP Certified - Joule Studio Developer" />
